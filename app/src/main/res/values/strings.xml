@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">MrPotato</string>
+    <string name="author_name">Andi Moammar Oetomo Ziaulhaq Korre</string>
+    <string name="author_nim">22415077</string>
+
+    <!-- Checkbox labels (concise to prevent clipping) -->
+    <string name="cb_hat">Topi</string>
+    <string name="cb_eyebrows">Alis</string>
+    <string name="cb_nose">Hidung</string>
+    <string name="cb_ears">Telinga</string>
+    <string name="cb_arms">Tangan</string>
+    <string name="cb_mouth">Mulut</string>
+    <string name="cb_eyes">Mata</string>
+    <string name="cb_mustache">Kumis</string>
+    <string name="cb_glasses">Kacamata</string>
+    <string name="cb_shoes">Sepatu</string>
+
+    <!-- Bulk Action Buttons -->
+    <string name="btn_show_all">Tampilkan Semua</string>
+    <string name="btn_hide_all">Sembunyikan Semua</string>
+
+    <!-- Toast messages template -->
+    <string name="toast_shown">%s ditampilkan</string>
+    <string name="toast_hidden">%s disembunyikan</string>
+    <string name="toast_all_shown">Semua komponen ditampilkan</string>
+    <string name="toast_all_hidden">Semua komponen disembunyikan</string>
+
+    <!-- Content Descriptions -->
+    <string name="desc_profile">Foto Profil Andi Moammar Oetomo Ziaulhaq Korre</string>
+    <string name="desc_body">Mr Potato Body</string>
+    <string name="desc_ears">Mr Potato Ears</string>
+    <string name="desc_arms">Mr Potato Arms</string>
+    <string name="desc_shoes">Mr Potato Shoes</string>
+    <string name="desc_eyes">Mr Potato Eyes</string>
+    <string name="desc_mouth">Mr Potato Mouth</string>
+    <string name="desc_eyebrows">Mr Potato Eyebrows</string>
+    <string name="desc_mustache">Mr Potato Mustache</string>
+    <string name="desc_nose">Mr Potato Nose</string>
+    <string name="desc_glasses">Mr Potato Glasses</string>
+    <string name="desc_hat">Mr Potato Hat</string>
+</resources>
