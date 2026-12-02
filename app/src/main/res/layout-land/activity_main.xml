@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/background"
+    android:padding="@dimen/activity_margin"
+    tools:context=".MainActivity">
+
+    <!-- Left Pane in Landscape: Controls & Identity in ScrollView -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Panel Identitas -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@color/card_background"
+                android:padding="@dimen/panel_padding"
+                android:elevation="@dimen/card_elevation">
+
+                <ImageView
+                    android:id="@+id/imgProfil"
+                    android:layout_width="@dimen/profile_image_size"
+                    android:layout_height="@dimen/profile_image_size"
+                    android:src="@drawable/foto_profil"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="@string/desc_profile" />
+
+                <TextView
+                    android:id="@+id/tvNama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/author_name"
+                    style="@style/IdentityTextStyle" />
+
+                <TextView
+                    android:id="@+id/tvNim"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/author_nim"
+                    style="@style/IdentityTextStyle" />
+
+            </LinearLayout>
+
+            <!-- Panel Kontrol CheckBox & Tombol Aksi Massal -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:background="@color/card_background"
+                android:padding="@dimen/panel_padding"
+                android:elevation="@dimen/card_elevation">
+
+                <!-- Baris 1: Hat & Eyebrows -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <CheckBox
+                        android:id="@+id/cbHat"
+                        android:text="@string/cb_hat"
+                        style="@style/AccessoryCheckboxStyle" />
+                    <CheckBox
+                        android:id="@+id/cbEyebrows"
+                        android:text="@string/cb_eyebrows"
+                        style="@style/AccessoryCheckboxStyle" />
+                </LinearLayout>
+
+                <!-- Baris 2: Nose & Ears -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/spacing_small">
+                    <CheckBox
+                        android:id="@+id/cbNose"
+                        android:text="@string/cb_nose"
+                        style="@style/AccessoryCheckboxStyle" />
+                    <CheckBox
+                        android:id="@+id/cbEars"
+                        android:text="@string/cb_ears"
+                        style="@style/AccessoryCheckboxStyle" />
+                </LinearLayout>
+
+                <!-- Baris 3: Arms & Mouth -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/spacing_small">
+                    <CheckBox
+                        android:id="@+id/cbArms"
+                        android:text="@string/cb_arms"
+                        style="@style/AccessoryCheckboxStyle" />
+                    <CheckBox
+                        android:id="@+id/cbMouth"
+                        android:text="@string/cb_mouth"
+                        style="@style/AccessoryCheckboxStyle" />
+                </LinearLayout>
+
+                <!-- Baris 4: Eyes & Mustache -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/spacing_small">
+                    <CheckBox
+                        android:id="@+id/cbEyes"
+                        android:text="@string/cb_eyes"
+                        style="@style/AccessoryCheckboxStyle" />
+                    <CheckBox
+                        android:id="@+id/cbMustache"
+                        android:text="@string/cb_mustache"
+                        style="@style/AccessoryCheckboxStyle" />
+                </LinearLayout>
+
+                <!-- Baris 5: Glasses & Shoes -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/spacing_small">
+                    <CheckBox
+                        android:id="@+id/cbGlasses"
+                        android:text="@string/cb_glasses"
+                        style="@style/AccessoryCheckboxStyle" />
+                    <CheckBox
+                        android:id="@+id/cbShoes"
+                        android:text="@string/cb_shoes"
+                        style="@style/AccessoryCheckboxStyle" />
+                </LinearLayout>
+
+                <!-- Tombol Aksi Massal -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/spacing_medium">
+
+                    <Button
+                        android:id="@+id/btnShowAll"
+                        android:text="@string/btn_show_all"
+                        style="@style/ActionButtonStyle" />
+
+                    <View
+                        android:layout_width="@dimen/spacing_small"
+                        android:layout_height="match_parent" />
+
+                    <Button
+                        android:id="@+id/btnHideAll"
+                        android:text="@string/btn_hide_all"
+                        style="@style/ActionButtonStyle"
+                        android:backgroundTint="@color/primary_variant" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="@dimen/spacing_medium"
+        android:layout_height="match_parent" />
+
+    <!-- Right Pane in Landscape: MrPotato Character FrameLayout -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/characterContainer"
+            android:layout_width="@dimen/character_container_width"
+            android:layout_height="@dimen/character_container_height"
+            android:background="@color/potato_container_bg"
+            android:elevation="@dimen/card_elevation">
+
+            <!-- 1) Body (Permanent, no CheckBox) -->
+            <ImageView
+                android:id="@+id/imgBody"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/body"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_body" />
+
+            <!-- 2) Ears -->
+            <ImageView
+                android:id="@+id/imgEars"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ears"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_ears" />
+
+            <!-- 3) Arms -->
+            <ImageView
+                android:id="@+id/imgArms"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/arms"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_arms" />
+
+            <!-- 4) Shoes -->
+            <ImageView
+                android:id="@+id/imgShoes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/shoes"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_shoes" />
+
+            <!-- 5) Eyes -->
+            <ImageView
+                android:id="@+id/imgEyes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/eyes"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_eyes" />
+
+            <!-- 6) Mouth -->
+            <ImageView
+                android:id="@+id/imgMouth"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/mouth"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_mouth" />
+
+            <!-- 7) Eyebrows -->
+            <ImageView
+                android:id="@+id/imgEyebrows"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/eyebrows"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_eyebrows" />
+
+            <!-- 8) Mustache -->
+            <ImageView
+                android:id="@+id/imgMustache"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/mustache"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_mustache" />
+
+            <!-- 9) Nose -->
+            <ImageView
+                android:id="@+id/imgNose"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/nose"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_nose" />
+
+            <!-- 10) Glasses -->
+            <ImageView
+                android:id="@+id/imgGlasses"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/glasses"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_glasses" />
+
+            <!-- 11) Hat -->
+            <ImageView
+                android:id="@+id/imgHat"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/hat"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_hat" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
